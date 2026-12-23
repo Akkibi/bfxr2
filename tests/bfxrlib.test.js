@@ -45,7 +45,7 @@ for (const format of ['readable', 'minified']) {
         assert.deepEqual(Object.keys(context).sort(), ['bfxr', 'clearTimeout', 'console', 'setTimeout']);
         assert.equal(vm.runInContext('Math.random', context), random);
         assert.equal(vm.runInContext('Math.clamp', context), undefined);
-        assert.equal(api.synths().length, 23);
+        assert.equal(api.synths().length, 24);
         assert.ok(api.presets('Bfxr').includes('jump'));
         assert.ok(api.presets('Transfxr').includes('bright_whistles'));
         assert.ok(api.presets('Jinglr').includes('confirm'));

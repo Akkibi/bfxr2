@@ -67,7 +67,8 @@ class Mixr extends PresetSynth {
             typeof Breathr === 'undefined' ? null : Breathr,
             typeof Choirr === 'undefined' ? null : Choirr,
             typeof Pluckr === 'undefined' ? null : Pluckr,
-            typeof Glitchr === 'undefined' ? null : Glitchr].filter(Boolean);
+            typeof Glitchr === 'undefined' ? null : Glitchr,
+            typeof Sleighr === 'undefined' ? null : Sleighr].filter(Boolean);
     }
     static source(name) { const Constructor = this.sources().find(c => c.name === name); return Constructor ? new Constructor() : null; }
 

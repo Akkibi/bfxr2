@@ -17,7 +17,7 @@ Transfxr moves a sound between two states, with independent curves for pitch, fi
 
 ## Sound makers
 
-The app has 23 synths. Preset buttons choose fresh sounds, parameter locks preserve favorite settings, and Randomize and Mutate explore variations.
+The app has 24 synths. Preset buttons choose fresh sounds, parameter locks preserve favorite settings, and Randomize and Mutate explore variations.
 
 | Synth | Sounds |
 | --- | --- |
@@ -44,6 +44,7 @@ The app has 23 synths. Preset buttons choose fresh sounds, parameter locks prese
 | Riftr | Portals, time reversal, gravity wells and dispersive force fields. |
 | Zappr | Electrical arcs, crackles, hum and sparks. |
 | Glitchr | Repeated, corrupted and missing digital fragments. |
+| Sleighr | Sleigh bells, Christmas chimes, "ho ho ho", chimney drops, hooves and firesides. |
 
 Use **Mix this sound** to copy a sound into Mixr. The copied settings stay independent of the original. Choose generators for either slot and use Regen or Regen Both to explore new combinations.
 
@@ -62,7 +63,7 @@ Example generators live in `tools/render/`. They check finite, bounded, audible 
 
 ## Embed in another app
 
-Copy [bfxrlib.min.js](lib/bfxrlib.min.js) into your project and include it with an ordinary script tag. All 23 synths and their presets are bundled; audio setup and caching are automatic.
+Copy [bfxrlib.min.js](lib/bfxrlib.min.js) into your project and include it with an ordinary script tag. All 24 synths and their presets are bundled; audio setup and caching are automatic.
 
 ```html
 <script src="bfxrlib.min.js"></script>

@@ -20,7 +20,7 @@ test('every engine renders PCM without Web Audio', () => {
     const run = engines();
     for (const name of ['Bfxr', 'Footsteppr', 'Transfxr', 'Mixr', 'Clonkr', 'Machinr', 'Jinglr',
         'Squishr', 'Crittr', 'Birdr', 'Signlr', 'Fractr', 'Riftr', 'Swarmr', 'Rustlr', 'Boomr',
-        'Zappr', 'Whooshr', 'Bouncr', 'Breathr', 'Choirr', 'Pluckr', 'Glitchr']) {
+        'Zappr', 'Whooshr', 'Bouncr', 'Breathr', 'Choirr', 'Pluckr', 'Glitchr', 'Sleighr']) {
         assert.equal(run(`(() => {
             const synth = new ${name}();
             if (synth.name === 'Mixr') synth.generate_recipe('cyber_bird');

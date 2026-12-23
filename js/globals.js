@@ -9,7 +9,8 @@ const SYNTH_DISPLAY_NAMES = {
     Fractr:'Cracker', Riftr:'Sci-fi', Swarmr:'Swarms',
     Rustlr:'Rustler', Boomr:'Boomer', Zappr:'Zapper',
     Whooshr:'Whoosh', Bouncr:'Bonks', Breathr:'Breath',
-    Choirr:'Choir', Pluckr:'Plucked', Glitchr:'Glitches'
+    Choirr:'Choir', Pluckr:'Plucked', Glitchr:'Glitches',
+    Sleighr:'Sleigh'
 };
 
 function synth_display_name(name) {

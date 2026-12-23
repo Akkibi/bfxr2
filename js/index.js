@@ -40,6 +40,9 @@ function register_tabs(){
     add_tab(new Riftr());
     add_tab(new Zappr());
     add_tab(new Glitchr());
+
+    // Seasonal.
+    add_tab(new Sleighr());
     SaveLoad.collection_save_enabled=true;
     set_tab_from_loaded_data();
     // New collections have no saved selection. Build only the visible panel.

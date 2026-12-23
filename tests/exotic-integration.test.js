@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const {createContext, root, plain} = require('./helpers/synth-context');
-const families = ['Crittr', 'Birdr', 'Signlr', 'Fractr', 'Riftr', 'Swarmr', 'Rustlr', 'Boomr', 'Zappr', 'Whooshr', 'Bouncr', 'Breathr', 'Choirr', 'Pluckr', 'Glitchr'];
+const families = ['Crittr', 'Birdr', 'Signlr', 'Fractr', 'Riftr', 'Swarmr', 'Rustlr', 'Boomr', 'Zappr', 'Whooshr', 'Bouncr', 'Breathr', 'Choirr', 'Pluckr', 'Glitchr', 'Sleighr'];
 
 for (const family of families) {
     test(`${family} survives sound files, share links, collections and Mixr copies`, () => {
@@ -56,7 +56,8 @@ test('navigation registers only current engines', () => {
         'Jinglr','Pluckr','Choirr',
         'Crittr','Birdr','Swarmr',
         'Clonkr','Bouncr','Fractr','Boomr','Rustlr','Squishr',
-        'Machinr','Breathr','Whooshr','Signlr','Riftr','Zappr','Glitchr'
+        'Machinr','Breathr','Whooshr','Signlr','Riftr','Zappr','Glitchr',
+        'Sleighr'
     ]);
     const labels = plain(api.run('tabs.map(tab=>tab.synth.display_name || tab.synth.name)'));
     assert.deepEqual(labels, [
@@ -64,7 +65,8 @@ test('navigation registers only current engines', () => {
         'Jingles','Plucked','Choir',
         'Beasts','Bird','Swarms',
         'Tangs','Bonks','Cracker','Boomer','Rustler','Squishy',
-        'Motors','Breath','Whoosh','Sonar','Sci-fi','Zapper','Glitches'
+        'Motors','Breath','Whoosh','Sonar','Sci-fi','Zapper','Glitches',
+        'Sleigh'
     ]);
     const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
     for (const family of families) {
